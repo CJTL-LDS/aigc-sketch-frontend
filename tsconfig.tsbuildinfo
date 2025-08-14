@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/vite-env.d.ts","./src/router/index.ts","./src/router/routes.ts","./src/store/index.ts","./src/store/modules/common.ts","./src/store/modules/main.ts","./src/types/api.d.ts","./src/app.vue","./src/components/basecanvas.vue","./src/components/baseloading.vue","./src/views/home/index.vue","./src/views/result/index.vue"],"version":"5.8.3"}

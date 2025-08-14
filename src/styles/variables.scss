@@ -1,0 +1,23 @@
+// styles/element/index.scss
+/* 只需要重写你需要的即可 */
+// @forward 'element-plus/theme-chalk/src/common/var.scss' with (
+//   $colors: (
+//     'success': (
+//       'base': rgba(119, 161, 124, 0.8),
+//     ),
+//   ),
+// );
+
+
+
+// 如果你想导入所有样式:
+// @use "element-plus/theme-chalk/src/index.scss" as *;
+
+@use "sass:math";
+$--design-width: 1080;
+
+@function px2vw($px) {
+  // $px / $--design-width * 100 * 1vw
+  @return math.div($px * 100vw, $--design-width);
+}
+
